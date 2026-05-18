@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "timezone": "Asia/Shanghai",
+  "article_pages": 4,
+  "items_per_page": 12,
+  "article_detail_limit": 5,
+  "fetch_timeout_seconds": 20,
+  "detail_fetch_timeout_seconds": 8,
+  "calendar_endpoint": "https://www.apec.org/apecapi/event/getevents",
+  "articles_endpoint": "https://www.apec.org/apecapi/article/getarticleswithfilters",
+  "official_site": "https://www.apec.org",
+  "seed_urls": [
+    "https://www.apec.org/engage-with-us/events-calendar",
+    "https://www.apec.org/what-we-achieved/newsroom",
+    "https://www.apec.org/press/news-releases/2025/china-unveils-apec-2026-theme-and-priorities-in-shenzhen",
+    "https://www.apec.org/press/news-releases/2026/apec-kicks-off-2026-meetings-to-advance-openness--innovation-and-cooperation",
+    "https://mddb.apec.org/Pages/default.aspx"
+  ],
+  "topics": {
+    "开放 / Openness": [
+      "trade",
+      "investment",
+      "ftaap",
+      "free trade area",
+      "market",
+      "supply chain",
+      "customs",
+      "services",
+      "standards",
+      "conformance",
+      "multilateral trading system",
+      "tariff",
+      "regional integration",
+      "cross-border",
+      "commerce"
+    ],
+    "创新 / Innovation": [
+      "innovation",
+      "digital",
+      "ai",
+      "artificial intelligence",
+      "data",
+      "ict",
+      "telecommunications",
+      "robotics",
+      "smart",
+      "e-commerce",
+      "technology",
+      "digitalization",
+      "online safety",
+      "interoperability"
+    ],
+    "合作 / Cooperation": [
+      "cooperation",
+      "capacity building",
+      "women",
+      "food security",
+      "energy",
+      "sme",
+      "small and medium",
+      "health",
+      "transportation",
+      "tourism",
+      "human resources",
+      "anti-corruption",
+      "ocean",
+      "fisheries",
+      "sustainability",
+      "resilience",
+      "inclusive"
+    ],
+    "贸易与投资": [
+      "committee on trade and investment",
+      "trade and investment",
+      "mrt",
+      "ministers responsible for trade",
+      "market access",
+      "paperless trade",
+      "supply chain resilience"
+    ],
+    "数字经济与 AI": [
+      "digital economy",
+      "ai",
+      "artificial intelligence",
+      "data flows",
+      "online safety",
+      "digital trade",
+      "digital tools"
+    ],
+    "妇女经济与包容增长": [
+      "women and the economy",
+      "women's economic empowerment",
+      "inclusive growth",
+      "opportunities for women",
+      "ppwe"
+    ],
+    "食品安全与农业": [
+      "food safety",
+      "food security",
+      "agri-food",
+      "agricultural",
+      "fscf"
+    ],
+    "海洋、绿色与可持续": [
+      "ocean",
+      "fisheries",
+      "green",
+      "low-carbon",
+      "sustainable",
+      "sustainability",
+      "climate"
+    ]
+  }
+}
